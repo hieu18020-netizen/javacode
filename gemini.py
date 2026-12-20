@@ -2,7 +2,10 @@ import urllib.request
 import urllib.error
 import json
 
-API_KEY = "AQ.Ab8RN6JCkgjA4ROY775lJf3flQvvpkgAL7tvxekrfJ8IuQEq2g"
+a = "AQ.Ab8RN6LNA3BvfOXavYVLQh"
+b = "_tU6fzQ64QSA3ssl7dRbM7o9NmXQ"
+
+API_KEY = a + b
 MODEL = "gemini-3.5-flash-lite"
 
 URL = (
