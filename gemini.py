@@ -6,7 +6,7 @@ a = "AQ.Ab8RN6LNA3BvfOXavYVLQh"
 b = "_tU6fzQ64QSA3ssl7dRbM7o9NmXQ"
 
 API_KEY = a + b
-MODEL = "gemini-3.8-flash"
+MODEL = "gemini-4-hydrogen"
 
 URL = (
     "https://generativelanguage.googleapis.com/v1beta/models/"
