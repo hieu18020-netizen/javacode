@@ -1,4 +1,4 @@
 @echo off
 cd /d "%~dp0"
-python gemini.py
+py -3 "%~dp0gemini.py"
 pause
